@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(233, 206, 183);
+    text-align: center;
+    font-family: arial;
+    height: 100vh;
+}
+
+h1{
+    color:rgb(146, 34, 55);
+    font-size: 60px;
+    margin: 0px;
+    line-height: 1;
+    display: block;
+    text-align: center;
+}
+
+h2{
+    color:black;
+    font-size: 40px;
+    text-align: center;
+}
+
+p{
+    color:black;
+    font-size: 30px;
+}
+
+.menu a{
+    background-color:rgb(242, 151, 169);
+    color:rgb(148, 30, 74);
+    padding:15px;
+    text-decoration: none;
+    border-radius: 10px;
+    margin:10px;
+    display: inline-block;
+}
+
+.menu a:hover {
+    background-color: rgb(255, 180, 200);
+    color: black;
+}
+
+.menu a:active {
+    background-color: red;
+    color: white;
+}
+
+.menu a:visited {
+    color: purple;
+}
+
+.baslik{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+    margin-top:-10px;
+}
+
+.logo{
+    width:340px;
+    display: block;
+    margin: 0 auto;
+} 
+
+.blog{
+    background-color: rgb(195, 160, 160);
+    width: 70%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 3px 10px gray;
+}
+
+.blogresim{
+    width: 300px;
+    border-radius: 15px;
+}
+
+.blog h3{
+    color: rgb(146, 34, 55);
+    font-size: 30px;
+}
+
+.blog p{
+    font-size: 22px;
+}
+
+.blog ul{
+    font-size: 22px;
+    text-align: left;
+    display: inline-block;
+}
+
+.kutu {
+    width: 60%;
+    margin: 80px auto;
+    background-color: rgb(228, 194, 194);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+}
+
+.buton {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: rgb(146, 34, 55);
+    color: rgb(247, 246, 246);
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.buton:hover {
+    background-color: rgb(120, 20, 40);
+}
